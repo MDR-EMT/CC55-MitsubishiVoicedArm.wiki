@@ -10,3 +10,5 @@
 
 3. Como usuario querría que los movimiento que realice el brazo mecánico mediante las instrucciones en la interfaz gráfica se guarden en un script(en el lenguaje Melfa Basic V) para poder cargar el scrip y replicar el movimiento.
 
+   1._CA3-1_: Si el usuario realiza un movimiento no permitido por el brazo mecánico, se parara el proceso de creación del script.
+
