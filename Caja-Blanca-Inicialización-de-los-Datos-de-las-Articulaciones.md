@@ -25,8 +25,10 @@ Caminos únicos:
 2.	1-3-4-8
 3.	1-3-5-6-8
 4.	1-3-5-7-8
+
 Casos de Prueba:
+
 1.	El eje de rotación es X, y se escribe el ángulo en ángulos Euler en su respectivo textbox como cadena de texto.
 2.	El eje de rotación es Y, y se escribe el ángulo en ángulos Euler en su respectivo textbox como cadena de texto.
 3.	El eje de rotación es Z, y se escribe el ángulo en ángulos Euler en su respectivo textbox como cadena de texto.
-1.	Es el caso por defecto, se escribe el ángulo inicial en el textbox como cadena de texto.
+4.	Es el caso por defecto, se escribe el ángulo inicial en el textbox como cadena de texto.
