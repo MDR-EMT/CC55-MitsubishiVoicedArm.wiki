@@ -19,4 +19,21 @@
 ```
 ![Grafo](https://github.com/MDR-EMT/CC55-MitsubishiVoicedArm/blob/master/CajaBlanca/CajaBlanca_ExportText.png?raw=true)
 
+Complejidad Ciclomática:
+V(G) = Aristas - Nodos + 2
+V(G) = 11 - 8 + 2 = 5 
+
+Caminos únicos:
+1. 1-2-3-4-5-6
+2. 1-2-3-4-6
+3. 1-2-4-5-6
+4. 1-2-4-6
+5. 1-6
+
+Casos de Prueba:
+1. Los TextBox tienen contenido, no existen los archivos
+2. 
+3. 
+4. 
+5. El textBox o PosTextBox no tienen contenido
 
