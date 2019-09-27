@@ -17,3 +17,6 @@
         File.AppendAllText(pathPos,textScript.PosTextBox.text);
     }
 ```
+![Grafo](https://github.com/MDR-EMT/CC55-MitsubishiVoicedArm/blob/master/CajaBlanca/CajaBlanca_TP.png?raw=true)
+
+
