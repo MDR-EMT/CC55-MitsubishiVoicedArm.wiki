@@ -31,9 +31,9 @@ Caminos únicos:
 5. 1-6
 
 Casos de Prueba:
-1. Los TextBox tienen contenido, no existen los archivos
-2. 
-3. 
-4. 
-5. El textBox o PosTextBox no tienen contenido
+1. Los 2 TextBox tienen contenido, crea el archivo FileEjecucion y lo escribe, crea el archivo FilePos y lo escribe.
+2. Los 2 TextBox tienen contenido, crea el archivo FileEjecucion y lo escribe, sobrescribe en el FilePos existente.
+3. Los 2 TextBox tienen contenido, sobrescribe en el FileEjecucion existente, crea el archivo FilePos.
+4. Los 2 TextBox tienen contenido, sobrescribe en el FileEjecucion existente, sobrescribe en el FilePos existente.
+5. El textBox o PosTextBox no tienen contenido.
 
